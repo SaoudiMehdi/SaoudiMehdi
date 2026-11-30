@@ -26,6 +26,27 @@ I care about code that is easy to read, tested where it matters, and honest abou
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h4><a href="https://github.com/SaoudiMehdi/newsreel">Newsreel</a>: a real-time, event-driven news platform</h4>
+      <p>The public edition of a platform I built and run in production. It follows ~74,000 actors indexed daily from Wikidata, collects news from public RSS feeds every 15 minutes, and links each article to the actors it names.</p>
+      <ul>
+        <li><b>Kafka</b> as the backbone: compacted and keyed topics, plain consumers, a dead-letter topic with replay</li>
+        <li><b>Cassandra</b> with a query-first data model, written at least once with idempotent upserts</li>
+        <li><b>Spring Boot</b> read API and website, hardened for a public front end</li>
+        <li><b>Prometheus, Alertmanager and Grafana</b> for alerting, plus daily backups whose restore is tested in CI</li>
+        <li>An end-to-end check that starts the whole stack in GitHub Actions and verifies it in 12 stages</li>
+        <li>80+ Architecture Decision Records, from the first design choices to production fixes</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Java-21-ED8B00?logo=openjdk&logoColor=white" alt="Java 21" />
+        <img src="https://img.shields.io/badge/Apache%20Kafka-event--driven-231F20?logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+        <img src="https://img.shields.io/badge/Cassandra-5.0-1287B1?logo=apachecassandra&logoColor=white" alt="Cassandra 5.0" />
+        <img src="https://img.shields.io/badge/Prometheus-monitoring-E6522C?logo=prometheus&logoColor=white" alt="Prometheus" />
+        <img src="https://img.shields.io/badge/Docker%20Compose-stack-2496ED?logo=docker&logoColor=white" alt="Docker Compose" />
+      </p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/SaoudiMehdi/fizzbuzz-api">fizzbuzz-api</a></h4>
       <p>A production-grade take on a classic exercise: a REST API that generates FizzBuzz sequences and tracks the most frequent request.</p>
@@ -59,14 +80,6 @@ I care about code that is easy to read, tested where it matters, and honest abou
   </tr>
 </table>
 
-### 🔒 Currently building (private)
-
-A **real-time data platform**, built and run end to end on my own:
-
-- **Event pipeline:** Kafka topics feeding Cassandra, with dead-letter handling
-- **Backend:** Java 21 and Spring Boot 4, with a read API in front of the data
-- **Front end:** Astro and Svelte, server-rendered
-- **Operations:** Docker Compose, Caddy, and monitoring with Prometheus, Grafana and Alertmanager
 
 ### 🛠️ Tech stack
 
